@@ -1,0 +1,46 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB and uploaded documents
+storage/
+chroma_db/
+chroma/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
