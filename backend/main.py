@@ -1,3 +1,4 @@
+
 import os
 
 from fastapi import FastAPI
@@ -40,10 +41,14 @@ app.add_middleware(
 )
 
 
-# DATABASE INITIALIZATION
+# DATABASE INITIALIZATION AND DEMO ACCOUNT
 @app.on_event("startup")
 def startup():
     init_db()
+
+    if os.getenv("SEED_DEMO_USER", "").lower() == "true":
+        from seed_demo import seed_demo_user
+        seed_demo_user()
 
 
 # API ROUTERS
