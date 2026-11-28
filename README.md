@@ -94,7 +94,7 @@ The `storage/` directory is created locally by the backend when required. It con
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vishnu25832/gapfinder-ai
 cd gapfinder-ai
 ```
 
